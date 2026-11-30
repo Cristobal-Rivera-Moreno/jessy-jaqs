@@ -3,9 +3,9 @@
 Demo landing page for **Jessy JAQ's**, a pizza place in Aguascalientes ("Simply Better Pizza").
 Static site: a single `index.html` plus `assets/logo.jpg`, with no build step and no dependencies.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FCristobal-Rivera-Moreno%2FJessy_Jaqs_Pizza_Landing_Page&project-name=jessy-jaqs&repository-name=Jessy_Jaqs_Pizza_Landing_Page)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FCristobal-Rivera-Moreno%2Fjessy-jaqs&project-name=jessy-jaqs&repository-name=jessy-jaqs)
 
-> The button works once the repository `Cristobal-Rivera-Moreno/Jessy_Jaqs_Pizza_Landing_Page` exists on GitHub.
+> The button works once the repository `Cristobal-Rivera-Moreno/jessy-jaqs` exists on GitHub.
 
 ## What's on the page
 
@@ -46,7 +46,7 @@ All of this is sample content for the client presentation:
 
 | What | For |
 |---|---|
-| A GitHub account with access to `Cristobal-Rivera-Moreno` | Create the `Jessy_Jaqs_Pizza_Landing_Page` repo and push this folder |
+| A GitHub account with access to `Cristobal-Rivera-Moreno` | Create the `jessy-jaqs` repo and push this folder |
 | A Vercel account (sign in with that GitHub account) | Import the repo. Vercel asks for permission to read it |
 | *(Optional)* Access to the domain's DNS | Point a custom domain at Vercel |
 
@@ -54,15 +54,16 @@ No environment variables, API keys or secrets are needed: it's a static site.
 
 **Steps**
 
-1. Create an empty repo named `Jessy_Jaqs_Pizza_Landing_Page` on GitHub.
+1. Create an empty repo named `jessy-jaqs` on GitHub.
 2. From this folder:
    ```bash
    git init && git add . && git commit -m "feat: Jessy JAQ's landing page"
    git branch -M main
-   git remote add origin git@github.com:Cristobal-Rivera-Moreno/Jessy_Jaqs_Pizza_Landing_Page.git
+   git remote add origin git@github.com:Cristobal-Rivera-Moreno/jessy-jaqs.git
    git push -u origin main
    ```
-3. Click **Deploy with Vercel** above, or go to Vercel → *Add New → Project* → import `Jessy_Jaqs_Pizza_Landing_Page`.
+3. Click **Deploy with Vercel** above, or go to Vercel → *Add New → Project* → import `jessy-jaqs`.
+   - Project name: keep **`jessy-jaqs`**. Vercel project names must be lowercase (letters, digits, `.`, `_`, `-`).
    - Framework preset: **Other**. Leave the build command and output directory empty.
 4. Every push to `main` redeploys automatically.
 
