@@ -11,24 +11,22 @@ Static site: a single `index.html` plus `assets/logo.jpg`, with no build step an
 
 | Section | Content |
 |---|---|
-| Top bar | Live open/closed status (Aguascalientes time zone) and the Instagram handle |
+| Top bar | Live open/closed status (Aguascalientes time zone), WhatsApp number and Instagram handle |
 | Hero | Launch of the new **Pepperoni Extra Queso**: "Aguascalientes, el antojo tiene nuevo nombre" |
-| Menu | 4 pizzas and 2 sides with photo carousels and category filters. "Lo quiero" opens the DM |
+| Menu | 4 pizzas and 2 sides with photo carousels and category filters. "Lo quiero" opens WhatsApp |
 | Promo | Martes de Pepperoni: 2x1 on medium pizzas |
-| Order builder | Pizza, crust, size and quantity give a live total, sent by DM |
+| Order builder | Pizza, crust, size and quantity give a live total, sent by WhatsApp |
 | Videos | Video player with a playlist and an Instagram call to action |
 | How to order, FAQ, Location | 4 steps, frequently asked questions, hours, and a Google Maps embed for Av. Universidad #737-A, Col. Fátima |
-| Chat | Assistant that **takes the order step by step** (pizza → size → quantity → side → name), shows the total and hands off to the DM |
+| Chat | Assistant that **takes the order step by step** (pizza → size → quantity → side → name), shows the total and hands off to WhatsApp |
 
 ## How orders reach the business
 
-The business takes orders by **Instagram DM** (`@jessy.jaqs`). Instagram can't prefill a DM, so every order button:
+The business takes orders by **WhatsApp at 449 439 0780** (`WHATSAPP_NUMBER = "524494390780"` at the top of the `<script>` in `index.html`). Every order button opens WhatsApp with the order already written; the customer just presses send.
 
-1. copies the order text to the clipboard,
-2. opens `ig.me/m/jessy.jaqs`, and
-3. shows a notice telling the customer to paste the message.
+The number also appears in the top bar, the contact section, the footer and the structured data (`telephone`). Instagram (`@jessy.jaqs`) stays linked as a social profile.
 
-To switch everything to WhatsApp, fill in `WHATSAPP_NUMBER` at the top of the `<script>` in `index.html` (for example `"5244900000000"`). Every button then opens WhatsApp with the message already written.
+To switch orders back to Instagram DM, set `WHATSAPP_NUMBER` to `""`. Instagram can't prefill a DM, so the buttons then copy the order to the clipboard, open `ig.me/m/jessy.jaqs` and show a notice telling the customer to paste it. The button labels and texts would need to say "DM" again.
 
 ## Placeholder content to replace
 
